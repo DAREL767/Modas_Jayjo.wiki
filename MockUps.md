@@ -7,3 +7,4 @@ A continuación se presentan los prototipos de pantalla preliminares diseñados 
 * **Gestión de Inventario (CRUD):** Tabla responsiva para consultar, filtrar y registrar prendas con sus respectivas imágenes.
 * **Arqueo y Contabilidad:** Dashboard intuitivo para cierres de caja diarios y visualización de balances.
 
+[Mockup de Aplicación web](https://lynx-zzs5r1.my.canva.site)
