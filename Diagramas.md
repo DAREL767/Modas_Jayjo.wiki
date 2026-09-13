@@ -12,4 +12,5 @@ Representa la estructura de las colecciones principales de MongoDB (`Productos`,
 
 ### Diagrama de Secuencia
 Muestra el flujo de comunicación entre el frontend en React, la cámara móvil, el backend en Python y MongoDB al escanear un producto.
-<img width="1920" height="680" alt="Vendedor" src="https://github.com/user-attachments/assets/9f263cd3-b0bf-46e4-b511-158184009fe1" />
+<img width="1920" height="800" alt="Vendedor" src="https://github.com/user-attachments/assets/e95e195c-1fe1-479f-932e-01318acd3305" />
+
