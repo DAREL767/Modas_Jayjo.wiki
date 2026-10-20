@@ -27,3 +27,8 @@
 
 ### Stakeholders
 * [[Validación Stakeholders|Validacion-Stakeholders]]
+
+---
+
+### Calidad
+   * [[Gestión de Riesgos|Gestion-de-Riesgos]]
