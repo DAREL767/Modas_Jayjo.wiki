@@ -1,6 +1,6 @@
 ## 2. Diagramas UML
 
-### Diagrama de Casos de Uso
+### Diagrama de Clases
 Define las clases principales y sus conexiones dentro del sistema (CRUD, escaneo de códigos, POS y arqueo).
 <img width="470" height="471" alt="Modas_Jayjo" src="https://github.com/user-attachments/assets/51cb977d-2d46-4476-aea3-42bf2ec066f2" />
 
