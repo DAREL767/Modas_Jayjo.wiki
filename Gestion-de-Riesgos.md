@@ -86,3 +86,5 @@ Este documento identifica, evalúa y da seguimiento a los riesgos del proyecto *
 ## 4. Seguimiento
  
 Los riesgos se revisan al cierre de cada avance. Los de severidad **alta** se atienden primero: R-01 y R-02 condicionan el cronograma, y R-03 es la siguiente acción técnica recomendada, junto con la integración de los flujos alineados a los mock-ups (CR-023).
+
+**Actualización (20 de octubre de 2026):** los flujos de venta, inventario y caja alineados a los mock-ups (CR-023) ya están integrados en `develop` (Pull Request #24). Siguen pendientes el escáner por cámara, la compresión de imágenes, los balances y el despliegue en la nube, por lo que R-02, R-03 y R-07 se mantienen activos.
