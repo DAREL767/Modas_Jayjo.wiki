@@ -17,6 +17,7 @@
 * [[User Flow|User-Flow]]
 * [[Diagramas UML|Diagramas]]
 * [[MockUps|MockUps]]
+* [[Arquitectura |Arquitectura]]
 
 ---
 
